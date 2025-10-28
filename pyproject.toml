@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biomass-pyrolysis-model"
+version = "0.1.0"
+description = "A Python-based simulation framework for biomass pyrolysis (prototype)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["click>=8.0"]
+authors = [{ name = "Dipl.-Ing. Jonas Weiß", email = "you@example.com" }]
+
+[project.scripts]
+biomass-pyrolysis-model = "biomass_pyrolysis_model.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
